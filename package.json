@@ -27,5 +27,9 @@
     "@splidejs/splide": "^4.1.4",
     "gsap": "^3.14.2",
     "yarn": "^1.22.22"
+  },
+  "resolutions": {
+    "minimatch": "^11.0.0",
+    "tar": "^8.0.0"
   }
 }

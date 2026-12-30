@@ -29,7 +29,7 @@
     "yarn": "^1.22.22"
   },
   "resolutions": {
-    "minimatch": "^11.0.0",
-    "tar": "^8.0.0"
+    "minimatch": "^11.0.25",
+    "tar": "^8.2.1"
   }
 }
